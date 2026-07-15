@@ -1,0 +1,183 @@
+
+
+
+<!DOCTYPE html>
+<html lang="tr"> 
+<head> 
+<title>Ana Sayfa | ESHABER-BLOG</title>
+
+ <meta charset="UTF-8">
+  <meta name="description" content="Es haber blog sitemizin ana sayfasıdır. Lütfen ziyaret edin.">
+  <meta name="keywords" content="ESHABER-BLOG,haberler,haber,eshaber,eshaber-blog">
+  <meta name="author" content="Musa Eymen Şahin">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="styleana.css?v=1.2">
+</head>
+
+
+<body> 
+<header>
+<nav class="navbar">
+
+<ul class="navbargrup1"> 
+<li class="navgrup1"><a href="hakkımızda.html">HAKKIMIZDA</a></li>
+<li class="navgrup1"><a href="emeğigeçenler.html">EMEĞİ GEÇENLER</a></li>
+<li class="navgrup1"><a href="iletişim.html">İLETİŞİM</a></li>
+</ul>
+<ul class="navbargrup2"> 
+<li class="navgrup2"><a href="">GİRİŞ YAP</a></li>
+<li class="navgrup2"><a href="">KAMPANYALARIMIZ</a></li>
+<li class="navgrup2"><a href="">MERAK EDİLENLER</a></li>
+
+</ul>
+</nav>
+</header>
+
+
+<div class="reklamarama">
+
+<video class="reklamvideo" src="reklamvideosu.mp4" controls autoplay muted loop ></video>
+<div class="reklamresim">
+<img  src=".png" alt="reklam">
+ </div>
+<div class="tamarama">
+<form action="arama.php" method="GET">
+<div class="aramaçubuğugenel">
+  <input type="text" class="aramakutusu" placeholder="BETA sürümünde arama kullanılamaz...">
+</div>
+</form>
+</div>
+</div>
+<h2 class="ilginiziçekebilir">İLGİNİZİ ÇEKEBİLİR</h2>
+
+
+<article class="resimüstühaberkontrol">
+<main class="kaydırıcı1">
+<section class="resimüstühaber3kontrolüst">
+
+<section class="resimüstühaber3üst">
+<a href="-hava-durumu-.html">
+<p  >HAVA DURUMU</p>
+</a>
+</section>
+
+<section class="resimhaber3üst">
+<a href="-hava-durumu-.html">
+<img  src="-hava-durumu-resim.webp" width="300px" height="200px" alt="HAVA DURUMU">
+</a>
+</section>
+</section>
+
+
+<section class="resimüstühaber2kontrolüst">
+
+<section class="resimüstühaber2üst">
+<a href="haber-2025-07-24-ilginc-bilgiler-.html">
+<p  >Birbirinden İlginç Bilgiler</p>
+</a>
+</section>
+
+<section class="resimhaber2üst">
+<a href="haber-2025-07-24-ilginc-bilgiler-.html">
+<img  src="haber-2025-07-24-ilginc-bilgiler-.Webp" width="300px" height="200px" alt="İlginç Bilgiler">
+</a>
+</section>
+</section>
+
+<section class="resimüstühaber1kontrolüst">
+
+<section class="resimüstühaber1üst">
+<a href="haber-2025-07-24-süperlig-ne-zaman-başlayacak-.html">
+<p  >Süper Lig ne zaman başlıyor?</p>
+</a>
+</section>
+
+<section class="resimhaber1üst">
+<a href="haber-2025-07-24-süperlig-ne-zaman-başlayacak-.html">
+<img  src="haber-2025-07-24-süperlig-ne-zaman-başlayacak-.Webp" width="300px" height="200px" alt="Süper Lig ne zaman başlayacak? TEMSİLİ GÖRSEL">
+</a>
+</section>
+</section>
+</main>
+
+<aside class="yan1">
+<p class="yanetiket"><span >İlginç veya bilmediğiniz şeyler mi öğrenmek istiyorsunuz? O zaman takipte kalın.</span></p>
+
+</aside>
+
+</article>
+
+
+
+<h2 class="öğrenmek">ÖĞRENMEK İSTEYENLER İÇİN</h2>
+
+
+<article class="resimüstühaberkontrol2">
+<main class="kaydırıcı2">
+<section class="resimüstühaber3kontrolalt">
+
+<section class="resimüstühaber3alt">
+<a href="haber-2025-07-24-statik-web-sitesi-nasil-yapilir-.html">
+<p  >Statik Web Sitesi Nasıl Yapılır?</p>
+</a>
+</section>
+
+<section class="resimhaber3alt">
+<a href="haber-2025-07-24-statik-web-sitesi-nasil-yapilir-.html">
+<img  src="haber-2025-07-24-statik-web-sitesi-nasil-yapilir-.Webp" width="300px" height="200px" alt="Web Sitesi Görsel">
+</a>
+</section>
+</section>
+
+
+<section class="resimüstühaber2kontrolalt">
+
+<section class="resimüstühaber2alt">
+<a href="haber-2025-07-24-matematikte-cozulemeyen-gizem-.html">
+<p >Matematikte Çözülemeyen Gizem</p>
+</a>
+</section>
+
+<section class="resimhaber2alt">
+<a href="haber-2025-07-24-matematikte-cozulemeyen-gizem-.html">
+<img  src="haber-2025-07-24-matematikte-cozulemeyen-gizem-.Webp" width="300px" height="200px" alt="Matematikte Çözülemeyen Gizem Temsili Görsel">
+</a>
+</section>
+</section>
+
+<section class="resimüstühaber1kontrolalt">
+
+<section class="resimüstühaber1alt">
+<a href="">
+<p  >Yakında...</p>
+</a>
+</section>
+
+<section class="resimhaber1alt">
+<a href="">
+<img  src="" width="300px" height="200px" alt="ŞU AN BİR GÖRSEL BULUNMUYOR">
+</a>
+</section>
+</section>
+</main>
+
+<aside class="yan2">
+<p class="yanetiket2"><span >Belki bulamadığınız bilgiler gözünüzün önündedir. Belki de doğru yere bakmak gerekir.</span></p>
+
+</aside>
+
+</article>
+
+
+
+
+
+
+
+</body>
+
+
+
+
+
+</html>

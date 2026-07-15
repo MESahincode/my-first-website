@@ -1,0 +1,115 @@
+body {
+  background-color: linen;
+  margin: 0;
+  padding: 0;
+}
+.navbar{
+display:flex;
+justify-content:space-between;
+flex-direction:row;
+align-items:center;
+background-color:black;
+}
+
+.buton{
+display:flex;
+flex-direction:row;
+gap:20px;
+list-style:none;
+
+}
+.buton a{
+color:white;
+text-decoration:none;
+padding:10px;
+transition: all 0.5s ease-in-out;
+font:15px Bahnschrift light, sans-serif;
+}
+.buton a:hover{
+color:lightblue;
+
+}
+
+
+
+
+@media (max-width: 768px){
+.navbar{
+display:flex;
+flex-direction:row;
+background-color:transparent;
+justify-content:center;
+}
+.buton{
+display:flex;
+flex-direction:column;
+gap:10px;
+list-style:none;
+background-color:black;
+}
+
+
+
+}
+
+
+
+
+.yazıkırmızıefektmaviyumuşak {
+margin-left:15px;
+  color:red;
+transition: all 0.5s ease-in-out;
+word-break: break-word;
+cursor:pointer;
+}
+
+.yazıkırmızıefektmaviyumuşak:hover{
+color:blue;
+
+}
+.baş {
+margin-left:15px;
+word-break: break-word;
+}
+.yazıorijinalefektmaviyumuşak{
+margin-left:15px;
+transition: all 0.5s ease-in-out;
+cursor:pointer;
+word-break: break-word;
+}
+.yazıorijinalefektmaviyumuşak:hover{
+color:blue;
+
+}
+.yazınormal{
+list-style:none;
+word-break: break-word;
+}
+
+
+.yazıkırmızıefektmaviyumuşak ol, .yazıkırmızıefektmaviyumuşak ul, .yazıkırmızıefektmaviyumuşak li {
+
+padding: 0;  
+margin-bottom: 10px; 
+word-break: break-word;
+
+}
+
+.baş ol, .baş ul, .baş li{
+
+padding: 0;
+margin-bottom: 10px; 
+word-break: break-word;
+
+}
+.yazıorijinalefektmaviyumuşak ol, .yazıorijinalefektmaviyumuşak ul, .yazıorijinalefektmaviyumuşak li {
+
+padding: 0;
+margin-bottom: 10px; 
+word-break: break-word;
+
+}
+
+
+
+

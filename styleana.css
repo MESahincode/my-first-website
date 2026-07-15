@@ -1,0 +1,479 @@
+ body{
+background-image:url("arkaplan.png");
+  background-repeat: no-repeat; /* Resmin tekrarlanmasını engeller */
+  background-position: center center; /* Resmi ortalar */
+  background-attachment:fixed; 
+  background-size: cover; /* Bu, resmin tüm arka planı kaplamasını sağlar */
+margin:0;
+padding:0;
+
+}
+
+.navbar {
+background-color:transparent;
+display:flex;
+flex-direction:row;
+justify-content:center;
+align-items:flex-start;
+top:0;
+
+}
+.navbargrup1 {
+margin-top:0;
+background-color: linen;
+display:flex;
+flex-direction:row;
+align-items:flex-start;
+gap:10px;
+flex:5;
+}
+.navgrup1 a{
+display:flex;
+text-decoration:none;
+color: #916b03;
+padding:10px;
+transition: all 0.5s ease-in-out;
+font:20px Bahnschrift light, sans-serif;
+}
+.navgrup1 {
+list-style:none;
+
+}
+.navgrup1 a:hover{
+background-color: rgba(0,0,0,0.1);
+
+}
+.navbargrup2 {
+margin-top:0;
+background-color:orange;
+display:flex;
+flex-direction:row;
+align-items:flex-start;
+gap:10px;
+flex:4;
+}
+.navgrup2 a{
+display:flex;
+text-decoration:none;
+color:black;
+padding:10px;
+transition: all 0.5s ease-in-out;
+font:15px Bahnschrift light, sans-serif;
+}
+.navgrup2 {
+list-style:none;
+
+}
+.navgrup2 a:hover{
+background-color: #cccf38;
+
+}
+
+
+
+.aramakutusu {
+    border: 2px solid black;
+    border-radius: 10px;
+    padding: 10px;
+    outline: none;
+}
+
+.aramakutusu {
+width:100%;
+font-size:14px;
+box-sizing: border-box;
+}
+::placeholder {
+  color:  rgba(89,56,43,0.7);
+  opacity: 1; /* Firefox */
+padding:10px;
+}
+
+@media (max-width: 768px) {
+body{
+  background-attachment:scroll; 
+}
+    .aramakutusu {
+       width:100%;
+font-size:13px;
+box-sizing: border-box;
+    }
+
+.navbargrup2 {
+display:flex;
+flex-direction:column;
+align-items:flex-start;
+gap:0px;
+}
+
+.navbargrup1 {
+display:flex;
+flex-direction:column;
+align-items:flex-start;
+gap:0px;
+}
+.navbargrup1 a{
+font:15px Bahnschrift light, sans-serif;
+
+}
+
+
+.navbar {
+display:flex;
+flex-direction:row;
+justify-content:center;
+align-items:flex-start;
+
+}
+.reklamvideo {
+        width: 50% !important; 
+flex-basis: 50% !important;
+    }
+    .tamarama {
+        width: 30% !important;
+        flex-basis: 30% !important;
+    }
+.reklamresim img{
+width: 100% !important;
+flex-basis: 100% !important;
+object-fit: cover ;
+aspect-ratio: 3/4 !important;
+}
+.reklamresim {
+order:2;
+flex-basis: 20% !important;
+width: 20% !important;
+
+
+
+
+}
+
+}
+
+
+.resimüstühaber1üst{
+position:absolute;
+left:0px;
+bottom:0px;
+text-align:center;
+width:280px;
+z-index:2;
+background-color: rgba(0, 0, 0, 0.7);
+padding:10px;
+
+}
+.resimüstühaber1üst a:hover{
+color:red;
+
+
+}
+.resimüstühaberkontrol{
+display:flex;
+flex-direction:row;
+justify-content:space-between;
+align-items:center;
+gap:20px;
+}
+.resimüstühaberkontrol2{
+display:flex;
+flex-direction:row;
+justify-content:space-between;
+align-items:center;
+gap:20px;
+}
+.resimüstühaber1kontrolüst{
+position:relative;
+top:5px;
+ width:300px; /* Resmin genişliğine eşit veya daha büyük yap */
+    height: 200px; /* Resmin yüksekliğine eşit veya daha büyük yap */
+flex-shrink:0;
+}
+
+.resimhaber1üst{
+padding:0px;
+position:absolute;
+z-index:1;
+}
+.resimüstühaber1üst a{
+text-decoration: none;
+color:white;
+transition: all 0.5s ease-in-out;
+
+}
+
+
+.resimüstühaber2üst{
+position:absolute;
+left:0px;
+bottom:0px;
+text-align:center;
+width:280px;
+z-index:2;
+background-color: rgba(0, 0, 0, 0.7);
+padding:10px;
+
+}
+.resimüstühaber2üst a:hover{
+color:red;
+
+
+}
+
+.resimüstühaber2kontrolüst{
+position:relative;
+top:5px;
+ width:300px; /* Resmin genişliğine eşit veya daha büyük yap */
+    height: 200px; /* Resmin yüksekliğine eşit veya daha büyük yap */
+flex-shrink:0;
+}
+
+.resimhaber2üst{
+padding:0;
+position:absolute;
+z-index:1;
+}
+.resimüstühaber2üst a{
+text-decoration: none;
+color:white;
+transition: all 0.5s ease-in-out;
+}
+
+
+
+
+.resimüstühaber3üst{
+position:absolute;
+left:0px;
+bottom:0px;
+text-align:center;
+width:280px;
+z-index:2;
+background-color: rgba(0, 0, 0, 0.7);
+padding:10px;
+
+}
+.resimüstühaber3üst a:hover{
+color:red;
+
+
+}
+
+.resimüstühaber3kontrolüst{
+position:relative;
+top:5px;
+ width:300px; /* Resmin genişliğine eşit veya daha büyük yap */
+    height: 200px; /* Resmin yüksekliğine eşit veya daha büyük yap */
+flex-shrink:0;
+}
+
+.resimhaber3üst{
+padding:0;
+position:absolute;
+z-index:1;
+}
+.resimüstühaber3üst a{
+text-decoration: none;
+color:white;
+transition: all 0.5s ease-in-out;
+}
+
+
+
+.resimüstühaber1alt{
+position:absolute;
+left:0px;
+bottom:0px;
+text-align:center;
+width:280px;
+z-index:2;
+background-color: rgba(0, 0, 0, 0.7);
+padding:10px;
+
+}
+.resimüstühaber1alt a:hover{
+color:red;
+
+
+}
+
+.resimüstühaber1kontrolalt{
+position:relative;
+top:5px;
+ width:300px; /* Resmin genişliğine eşit veya daha büyük yap */
+    height: 200px; /* Resmin yüksekliğine eşit veya daha büyük yap */
+flex-shrink:0;
+}
+
+.resimhaber1alt{
+padding:0;
+position:absolute;
+z-index:1;
+}
+.resimüstühaber1alt a{
+text-decoration: none;
+color:white;
+transition: all 0.5s ease-in-out;
+}
+
+
+.resimüstühaber2alt{
+position:absolute;
+left:0px;
+bottom:0px;
+text-align:center;
+width:280px;
+z-index:2;
+background-color: rgba(0, 0, 0, 0.7);
+padding:10px;
+
+}
+.resimüstühaber2alt a:hover{
+color:red;
+
+
+}
+
+.resimüstühaber2kontrolalt{
+position:relative;
+top:5px;
+ width:300px; /* Resmin genişliğine eşit veya daha büyük yap */
+    height: 200px; /* Resmin yüksekliğine eşit veya daha büyük yap */
+flex-shrink:0;
+}
+
+.resimhaber2alt{
+padding:0;
+position:absolute;
+z-index:1;
+}
+.resimüstühaber2alt a{
+text-decoration: none;
+color:white;
+transition: all 0.5s ease-in-out;
+}
+
+.resimüstühaber3alt{
+position:absolute;
+left:0px;
+bottom:0px;
+text-align:center;
+width:280px;
+z-index:2;
+background-color: rgba(0, 0, 0, 0.7);
+padding:10px;
+
+}
+.resimüstühaber3alt a:hover{
+color:red;
+
+
+}
+
+.resimüstühaber3kontrolalt{
+position:relative;
+top:5px;
+ width:300px; /* Resmin genişliğine eşit veya daha büyük yap */
+    height: 200px; /* Resmin yüksekliğine eşit veya daha büyük yap */
+flex-shrink:0;
+}
+
+.resimhaber3alt{
+padding:0;
+position:absolute;
+z-index:1;
+}
+.resimüstühaber3alt a{
+text-decoration: none;
+color:white;
+transition: all 0.5s ease-in-out;
+}
+
+
+
+
+.yan1{
+flex:1;
+display:flex;
+flex-wrap:wrap;
+background-color:lightblue;
+color:black;
+text-align:center;
+}
+.yan2{
+flex:0.5;
+display:flex;
+flex-wrap:wrap;
+background-color:lightblue;
+color:black;
+text-align:center;
+}
+.kaydırıcı1{
+display:flex;
+overflow-x:auto; 
+flex-wrap:nowrap;
+flex:3;
+gap:20px;
+margin-left:10px;
+ scrollbar-width: thin; /* Firefox */
+    scrollbar-color: black white; /* Firefox */
+}
+.kaydırıcı2{
+display:flex;
+overflow-x:auto; 
+flex-wrap:nowrap;
+flex:3;
+gap:20px;
+margin-left:10px;
+ scrollbar-width: thin; /* Firefox */
+    scrollbar-color: black white; /* Firefox */
+}
+
+
+
+.ilginiziçekebilir{
+background-color:black;
+color:white;
+margin-left:0px;
+margin-top:10px;
+margin-bottom:0px;
+text-align:center;
+}
+.öğrenmek{
+background-color:black;
+color:white;
+margin-left:0px;
+margin-top:10px;
+margin-bottom:0px;
+text-align:center;
+}
+.reklamvideo{
+width:30%;
+order:1;
+flex-basis:30%;
+}
+.reklamarama{
+display:flex;
+flex-direction:row;
+align-items:center;
+justify-content:space-between;
+
+}
+.tamarama{
+order:3;
+width:30%;
+flex-basis:30%;
+
+}
+.reklamresim {
+order:2;
+width: 30% ;
+flex-basis: 30% ;
+
+}
+.reklamresim img{
+width: 100% ;
+flex-basis: 100% ;
+object-fit: cover ;
+aspect-ratio: 16/9;
+}
